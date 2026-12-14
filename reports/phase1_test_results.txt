@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.3, pytest-9.1.1, pluggy-1.6.0 -- /Users/ayushjha/Desktop/wind-turbine-condition-monitoring/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests
+plugins: anyio-4.13.0
+collecting ... 
+collecting 13 items                                                            
+
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_exact_152_features_and_canonical_order[40000] PASSED [  7%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_exact_152_features_and_canonical_order[80000] PASSED [ 15%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_deterministic_repeated_extraction PASSED [ 23%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_psd_integration_parseval_consistency[40000] PASSED [ 30%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_psd_integration_parseval_consistency[80000] PASSED [ 38%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_constant_signals_with_zero_and_nonzero_dc_offsets[0.0] PASSED [ 46%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_constant_signals_with_zero_and_nonzero_dc_offsets[5.0] PASSED [ 53%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_constant_signals_with_zero_and_nonzero_dc_offsets[-42.5] PASSED [ 61%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_constant_signals_with_zero_and_nonzero_dc_offsets[1000000.0] PASSED [ 69%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_low_amplitude_valid_signal PASSED [ 76%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_low_amplitude_valid_signal_with_substantial_dc_offset PASSED [ 84%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_training_and_inference_feature_parity PASSED [ 92%]
+Users/ayushjha/Desktop/wind-turbine-condition-monitoring/tests/test_features_and_pipeline.py::test_malformed_inference_inputs_rejected PASSED [100%]
+
+============================== 13 passed in 1.34s ==============================

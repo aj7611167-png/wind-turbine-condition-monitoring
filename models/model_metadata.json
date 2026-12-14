@@ -1,0 +1,1245 @@
+{
+  "selected_window_config": "1s",
+  "window_samples": 40000,
+  "sampling_rate_hz": 40000,
+  "selected_feature_set": "engineered_222",
+  "n_features": 222,
+  "feature_names": [
+    "AN3_rms",
+    "AN3_iqr",
+    "AN3_peak_abs",
+    "AN3_peak_to_peak",
+    "AN3_crest_factor",
+    "AN3_kurtosis_excess",
+    "AN3_skewness",
+    "AN3_shape_factor",
+    "AN3_spectral_total_power",
+    "AN3_dominant_freq_hz",
+    "AN3_spectral_centroid_hz",
+    "AN3_spectral_bandwidth_hz",
+    "AN3_spectral_entropy",
+    "AN3_band_10_100hz",
+    "AN3_band_100_500hz",
+    "AN3_band_500_2000hz",
+    "AN3_band_2000_6000hz",
+    "AN3_band_6000_12000hz",
+    "AN3_band_12000_20000hz",
+    "AN4_rms",
+    "AN4_iqr",
+    "AN4_peak_abs",
+    "AN4_peak_to_peak",
+    "AN4_crest_factor",
+    "AN4_kurtosis_excess",
+    "AN4_skewness",
+    "AN4_shape_factor",
+    "AN4_spectral_total_power",
+    "AN4_dominant_freq_hz",
+    "AN4_spectral_centroid_hz",
+    "AN4_spectral_bandwidth_hz",
+    "AN4_spectral_entropy",
+    "AN4_band_10_100hz",
+    "AN4_band_100_500hz",
+    "AN4_band_500_2000hz",
+    "AN4_band_2000_6000hz",
+    "AN4_band_6000_12000hz",
+    "AN4_band_12000_20000hz",
+    "AN5_rms",
+    "AN5_iqr",
+    "AN5_peak_abs",
+    "AN5_peak_to_peak",
+    "AN5_crest_factor",
+    "AN5_kurtosis_excess",
+    "AN5_skewness",
+    "AN5_shape_factor",
+    "AN5_spectral_total_power",
+    "AN5_dominant_freq_hz",
+    "AN5_spectral_centroid_hz",
+    "AN5_spectral_bandwidth_hz",
+    "AN5_spectral_entropy",
+    "AN5_band_10_100hz",
+    "AN5_band_100_500hz",
+    "AN5_band_500_2000hz",
+    "AN5_band_2000_6000hz",
+    "AN5_band_6000_12000hz",
+    "AN5_band_12000_20000hz",
+    "AN6_rms",
+    "AN6_iqr",
+    "AN6_peak_abs",
+    "AN6_peak_to_peak",
+    "AN6_crest_factor",
+    "AN6_kurtosis_excess",
+    "AN6_skewness",
+    "AN6_shape_factor",
+    "AN6_spectral_total_power",
+    "AN6_dominant_freq_hz",
+    "AN6_spectral_centroid_hz",
+    "AN6_spectral_bandwidth_hz",
+    "AN6_spectral_entropy",
+    "AN6_band_10_100hz",
+    "AN6_band_100_500hz",
+    "AN6_band_500_2000hz",
+    "AN6_band_2000_6000hz",
+    "AN6_band_6000_12000hz",
+    "AN6_band_12000_20000hz",
+    "AN7_rms",
+    "AN7_iqr",
+    "AN7_peak_abs",
+    "AN7_peak_to_peak",
+    "AN7_crest_factor",
+    "AN7_kurtosis_excess",
+    "AN7_skewness",
+    "AN7_shape_factor",
+    "AN7_spectral_total_power",
+    "AN7_dominant_freq_hz",
+    "AN7_spectral_centroid_hz",
+    "AN7_spectral_bandwidth_hz",
+    "AN7_spectral_entropy",
+    "AN7_band_10_100hz",
+    "AN7_band_100_500hz",
+    "AN7_band_500_2000hz",
+    "AN7_band_2000_6000hz",
+    "AN7_band_6000_12000hz",
+    "AN7_band_12000_20000hz",
+    "AN8_rms",
+    "AN8_iqr",
+    "AN8_peak_abs",
+    "AN8_peak_to_peak",
+    "AN8_crest_factor",
+    "AN8_kurtosis_excess",
+    "AN8_skewness",
+    "AN8_shape_factor",
+    "AN8_spectral_total_power",
+    "AN8_dominant_freq_hz",
+    "AN8_spectral_centroid_hz",
+    "AN8_spectral_bandwidth_hz",
+    "AN8_spectral_entropy",
+    "AN8_band_10_100hz",
+    "AN8_band_100_500hz",
+    "AN8_band_500_2000hz",
+    "AN8_band_2000_6000hz",
+    "AN8_band_6000_12000hz",
+    "AN8_band_12000_20000hz",
+    "AN9_rms",
+    "AN9_iqr",
+    "AN9_peak_abs",
+    "AN9_peak_to_peak",
+    "AN9_crest_factor",
+    "AN9_kurtosis_excess",
+    "AN9_skewness",
+    "AN9_shape_factor",
+    "AN9_spectral_total_power",
+    "AN9_dominant_freq_hz",
+    "AN9_spectral_centroid_hz",
+    "AN9_spectral_bandwidth_hz",
+    "AN9_spectral_entropy",
+    "AN9_band_10_100hz",
+    "AN9_band_100_500hz",
+    "AN9_band_500_2000hz",
+    "AN9_band_2000_6000hz",
+    "AN9_band_6000_12000hz",
+    "AN9_band_12000_20000hz",
+    "AN10_rms",
+    "AN10_iqr",
+    "AN10_peak_abs",
+    "AN10_peak_to_peak",
+    "AN10_crest_factor",
+    "AN10_kurtosis_excess",
+    "AN10_skewness",
+    "AN10_shape_factor",
+    "AN10_spectral_total_power",
+    "AN10_dominant_freq_hz",
+    "AN10_spectral_centroid_hz",
+    "AN10_spectral_bandwidth_hz",
+    "AN10_spectral_entropy",
+    "AN10_band_10_100hz",
+    "AN10_band_100_500hz",
+    "AN10_band_500_2000hz",
+    "AN10_band_2000_6000hz",
+    "AN10_band_6000_12000hz",
+    "AN10_band_12000_20000hz",
+    "AN3_min_ac",
+    "AN3_max_ac",
+    "AN3_subwin_rms_mean",
+    "AN3_subwin_rms_std",
+    "AN3_subwin_rms_min",
+    "AN3_subwin_rms_max",
+    "AN3_diff_rms",
+    "AN3_zero_crossing_rate",
+    "AN4_min_ac",
+    "AN4_max_ac",
+    "AN4_subwin_rms_mean",
+    "AN4_subwin_rms_std",
+    "AN4_subwin_rms_min",
+    "AN4_subwin_rms_max",
+    "AN4_diff_rms",
+    "AN4_zero_crossing_rate",
+    "AN5_min_ac",
+    "AN5_max_ac",
+    "AN5_subwin_rms_mean",
+    "AN5_subwin_rms_std",
+    "AN5_subwin_rms_min",
+    "AN5_subwin_rms_max",
+    "AN5_diff_rms",
+    "AN5_zero_crossing_rate",
+    "AN6_min_ac",
+    "AN6_max_ac",
+    "AN6_subwin_rms_mean",
+    "AN6_subwin_rms_std",
+    "AN6_subwin_rms_min",
+    "AN6_subwin_rms_max",
+    "AN6_diff_rms",
+    "AN6_zero_crossing_rate",
+    "AN7_min_ac",
+    "AN7_max_ac",
+    "AN7_subwin_rms_mean",
+    "AN7_subwin_rms_std",
+    "AN7_subwin_rms_min",
+    "AN7_subwin_rms_max",
+    "AN7_diff_rms",
+    "AN7_zero_crossing_rate",
+    "AN8_min_ac",
+    "AN8_max_ac",
+    "AN8_subwin_rms_mean",
+    "AN8_subwin_rms_std",
+    "AN8_subwin_rms_min",
+    "AN8_subwin_rms_max",
+    "AN8_diff_rms",
+    "AN8_zero_crossing_rate",
+    "AN9_min_ac",
+    "AN9_max_ac",
+    "AN9_subwin_rms_mean",
+    "AN9_subwin_rms_std",
+    "AN9_subwin_rms_min",
+    "AN9_subwin_rms_max",
+    "AN9_diff_rms",
+    "AN9_zero_crossing_rate",
+    "AN10_min_ac",
+    "AN10_max_ac",
+    "AN10_subwin_rms_mean",
+    "AN10_subwin_rms_std",
+    "AN10_subwin_rms_min",
+    "AN10_subwin_rms_max",
+    "AN10_diff_rms",
+    "AN10_zero_crossing_rate",
+    "ratio_AN9_to_AN4_rms",
+    "ratio_AN8_to_AN3_rms",
+    "ratio_hss_to_lss_rms",
+    "diff_AN8_AN9_rms",
+    "diff_AN3_AN4_rms",
+    "mean_all_channels_rms"
+  ],
+  "selected_model": "RandomForest",
+  "xgboost_available": false,
+  "xgboost_unavailable_reason": "XGBoost Library (libxgboost.dylib) could not be loaded.",
+  "class_labels": {
+    "0": "Healthy",
+    "1": "Damaged (Potential Anomaly)"
+  },
+  "decision_threshold": 0.5,
+  "dev_recordings": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8"
+  ],
+  "test_recordings": [
+    "D10",
+    "D9",
+    "H10",
+    "H9"
+  ],
+  "healthy_baseline_recordings": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8"
+  ],
+  "healthy_baseline_stats": {
+    "AN3": {
+      "rms": {
+        "mean": 1.132113075839107,
+        "std": 0.027799823207864123
+      },
+      "kurtosis_excess": {
+        "mean": -0.012505252051963577,
+        "std": 0.05425424482073193
+      },
+      "crest_factor": {
+        "mean": 4.370516876074576,
+        "std": 0.4510178842858011
+      }
+    },
+    "AN4": {
+      "rms": {
+        "mean": 1.9135557376091683,
+        "std": 0.04722935312100989
+      },
+      "kurtosis_excess": {
+        "mean": -0.2136769503303186,
+        "std": 0.06631916448775445
+      },
+      "crest_factor": {
+        "mean": 4.045305038707,
+        "std": 0.31183081151371284
+      }
+    },
+    "AN5": {
+      "rms": {
+        "mean": 1.7152192813908216,
+        "std": 0.052419206781975626
+      },
+      "kurtosis_excess": {
+        "mean": -0.006019339877484439,
+        "std": 0.06661506945443257
+      },
+      "crest_factor": {
+        "mean": 4.232098334243939,
+        "std": 0.2838825683893151
+      }
+    },
+    "AN6": {
+      "rms": {
+        "mean": 2.806603102940393,
+        "std": 0.06069937594388138
+      },
+      "kurtosis_excess": {
+        "mean": 0.009384929001702161,
+        "std": 0.041164669381047715
+      },
+      "crest_factor": {
+        "mean": 4.346567894637567,
+        "std": 0.27551191761772287
+      }
+    },
+    "AN7": {
+      "rms": {
+        "mean": 2.6184433089063943,
+        "std": 0.044162925543735916
+      },
+      "kurtosis_excess": {
+        "mean": 0.0771386096743855,
+        "std": 0.0366885124962362
+      },
+      "crest_factor": {
+        "mean": 4.53010166094047,
+        "std": 0.30194909216632415
+      }
+    },
+    "AN8": {
+      "rms": {
+        "mean": 4.738088117988807,
+        "std": 0.10607746308779163
+      },
+      "kurtosis_excess": {
+        "mean": -0.30625082627302985,
+        "std": 0.051273518624989065
+      },
+      "crest_factor": {
+        "mean": 3.7581821667282944,
+        "std": 0.23414011786171443
+      }
+    },
+    "AN9": {
+      "rms": {
+        "mean": 2.0571690523658153,
+        "std": 0.05255560159853017
+      },
+      "kurtosis_excess": {
+        "mean": -0.25541471699231993,
+        "std": 0.04213616067805207
+      },
+      "crest_factor": {
+        "mean": 3.477065242025471,
+        "std": 0.21459819011970777
+      }
+    },
+    "AN10": {
+      "rms": {
+        "mean": 1.9077499361278527,
+        "std": 0.04545039992607532
+      },
+      "kurtosis_excess": {
+        "mean": 0.06329274407146687,
+        "std": 0.07023443535369579
+      },
+      "crest_factor": {
+        "mean": 4.3801102886092975,
+        "std": 0.34070655825113194
+      }
+    }
+  },
+  "iforest_thresholds": {
+    "p95_warning": 0.4808510593452342,
+    "p99_anomaly": 0.5026072661179021,
+    "healthy_dev_min": 0.38854736108962495,
+    "healthy_dev_max": 0.5596541759362
+  },
+  "selected_model_dev_cv": {
+    "window_config": "1s",
+    "feature_set": "engineered_222",
+    "n_features": 222,
+    "model": "RandomForest",
+    "cv_time_sec": 0.653,
+    "window_metrics": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": {
+        "tn": 480,
+        "fp": 0,
+        "fn": 0,
+        "tp": 480
+      }
+    },
+    "recording_metrics": {
+      "primary_mean_prob": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 8,
+          "fp": 0,
+          "fn": 0,
+          "tp": 8
+        }
+      },
+      "secondary_majority_vote_accuracy": 1.0,
+      "per_recording": {
+        "D1": {
+          "true_label": 1,
+          "mean_prob": 0.999222,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D2": {
+          "true_label": 1,
+          "mean_prob": 0.999944,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D3": {
+          "true_label": 1,
+          "mean_prob": 1.0,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D4": {
+          "true_label": 1,
+          "mean_prob": 1.0,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D5": {
+          "true_label": 1,
+          "mean_prob": 0.999889,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D6": {
+          "true_label": 1,
+          "mean_prob": 0.999889,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D7": {
+          "true_label": 1,
+          "mean_prob": 0.999944,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D8": {
+          "true_label": 1,
+          "mean_prob": 0.999944,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "H1": {
+          "true_label": 0,
+          "mean_prob": 0.0,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H2": {
+          "true_label": 0,
+          "mean_prob": 0.000333,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H3": {
+          "true_label": 0,
+          "mean_prob": 0.000167,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H4": {
+          "true_label": 0,
+          "mean_prob": 0.000944,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H5": {
+          "true_label": 0,
+          "mean_prob": 0.000111,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H6": {
+          "true_label": 0,
+          "mean_prob": 0.0015,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H7": {
+          "true_label": 0,
+          "mean_prob": 0.000222,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H8": {
+          "true_label": 0,
+          "mean_prob": 0.000722,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        }
+      }
+    }
+  },
+  "selected_model_heldout_test": {
+    "window_metrics": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": {
+        "tn": 120,
+        "fp": 0,
+        "fn": 0,
+        "tp": 120
+      }
+    },
+    "recording_metrics": {
+      "primary_mean_prob": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 2,
+          "fp": 0,
+          "fn": 0,
+          "tp": 2
+        }
+      },
+      "secondary_majority_vote_accuracy": 1.0,
+      "per_recording": {
+        "D10": {
+          "true_label": 1,
+          "mean_prob": 0.999833,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "D9": {
+          "true_label": 1,
+          "mean_prob": 0.999889,
+          "vote_frac_damaged": 1.0,
+          "pred_label_mean_prob": 1
+        },
+        "H10": {
+          "true_label": 0,
+          "mean_prob": 0.000111,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        },
+        "H9": {
+          "true_label": 0,
+          "mean_prob": 0.000778,
+          "vote_frac_damaged": 0.0,
+          "pred_label_mean_prob": 0
+        }
+      }
+    },
+    "top_20_features": [
+      {
+        "feature": "AN7_spectral_centroid_hz",
+        "importance": 0.02
+      },
+      {
+        "feature": "AN6_diff_rms",
+        "importance": 0.02
+      },
+      {
+        "feature": "AN7_subwin_rms_mean",
+        "importance": 0.02
+      },
+      {
+        "feature": "AN8_min_ac",
+        "importance": 0.02
+      },
+      {
+        "feature": "ratio_AN8_to_AN3_rms",
+        "importance": 0.02
+      },
+      {
+        "feature": "AN7_spectral_bandwidth_hz",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN8_spectral_centroid_hz",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN9_spectral_entropy",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN5_max_ac",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN5_subwin_rms_mean",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN8_max_ac",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN8_diff_rms",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN9_min_ac",
+        "importance": 0.016666666666666666
+      },
+      {
+        "feature": "AN4_iqr",
+        "importance": 0.013333333333333334
+      },
+      {
+        "feature": "AN4_band_100_500hz",
+        "importance": 0.013333333333333334
+      },
+      {
+        "feature": "AN7_rms",
+        "importance": 0.013333333333333334
+      },
+      {
+        "feature": "AN8_peak_to_peak",
+        "importance": 0.013333333333333334
+      },
+      {
+        "feature": "AN9_rms",
+        "importance": 0.013333333333333334
+      },
+      {
+        "feature": "AN9_spectral_bandwidth_hz",
+        "importance": 0.013333333333333334
+      },
+      {
+        "feature": "AN9_band_10_100hz",
+        "importance": 0.013333333333333334
+      }
+    ]
+  },
+  "iforest_heldout_test": {
+    "healthy_p95_threshold": 0.4808510593452342,
+    "healthy_p99_threshold": 0.5026072661179021,
+    "roc_auc": 1.0,
+    "pr_auc": 0.9999999999999998,
+    "accuracy_at_p95": 0.9166666666666666,
+    "precision_at_p95": 0.8571428571428571,
+    "recall_at_p95": 1.0,
+    "f1_at_p95": 0.9230769230769231,
+    "confusion_matrix_at_p95": {
+      "tn": 100,
+      "fp": 20,
+      "fn": 0,
+      "tp": 120
+    }
+  },
+  "all_models_heldout_test": {
+    "RandomForest": {
+      "window_metrics": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 120,
+          "fp": 0,
+          "fn": 0,
+          "tp": 120
+        }
+      },
+      "recording_metrics": {
+        "primary_mean_prob": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": {
+            "tn": 2,
+            "fp": 0,
+            "fn": 0,
+            "tp": 2
+          }
+        },
+        "secondary_majority_vote_accuracy": 1.0,
+        "per_recording": {
+          "D10": {
+            "true_label": 1,
+            "mean_prob": 0.999833,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "D9": {
+            "true_label": 1,
+            "mean_prob": 0.999889,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "H10": {
+            "true_label": 0,
+            "mean_prob": 0.000111,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          },
+          "H9": {
+            "true_label": 0,
+            "mean_prob": 0.000778,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          }
+        }
+      },
+      "top_20_features": [
+        {
+          "feature": "AN7_spectral_centroid_hz",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN6_diff_rms",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN7_subwin_rms_mean",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN8_min_ac",
+          "importance": 0.02
+        },
+        {
+          "feature": "ratio_AN8_to_AN3_rms",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN7_spectral_bandwidth_hz",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN8_spectral_centroid_hz",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_spectral_entropy",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN5_max_ac",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN5_subwin_rms_mean",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN8_max_ac",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN8_diff_rms",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_min_ac",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN4_iqr",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN4_band_100_500hz",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN7_rms",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN8_peak_to_peak",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN9_rms",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN9_spectral_bandwidth_hz",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN9_band_10_100hz",
+          "importance": 0.013333333333333334
+        }
+      ]
+    },
+    "ExtraTrees": {
+      "window_metrics": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 120,
+          "fp": 0,
+          "fn": 0,
+          "tp": 120
+        }
+      },
+      "recording_metrics": {
+        "primary_mean_prob": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": {
+            "tn": 2,
+            "fp": 0,
+            "fn": 0,
+            "tp": 2
+          }
+        },
+        "secondary_majority_vote_accuracy": 1.0,
+        "per_recording": {
+          "D10": {
+            "true_label": 1,
+            "mean_prob": 0.996889,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "D9": {
+            "true_label": 1,
+            "mean_prob": 0.999056,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "H10": {
+            "true_label": 0,
+            "mean_prob": 0.000111,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          },
+          "H9": {
+            "true_label": 0,
+            "mean_prob": 0.000167,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          }
+        }
+      },
+      "top_20_features": [
+        {
+          "feature": "AN10_iqr",
+          "importance": 0.02666666666666667
+        },
+        {
+          "feature": "AN4_diff_rms",
+          "importance": 0.023333333333333334
+        },
+        {
+          "feature": "AN9_rms",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN9_band_12000_20000hz",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN10_rms",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN5_subwin_rms_mean",
+          "importance": 0.02
+        },
+        {
+          "feature": "AN3_spectral_total_power",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_spectral_entropy",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_band_2000_6000hz",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_band_6000_12000hz",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN10_spectral_bandwidth_hz",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN5_min_ac",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_subwin_rms_mean",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN9_diff_rms",
+          "importance": 0.016666666666666666
+        },
+        {
+          "feature": "AN7_spectral_centroid_hz",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN8_band_10_100hz",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN8_band_6000_12000hz",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN5_subwin_rms_min",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN6_subwin_rms_min",
+          "importance": 0.013333333333333334
+        },
+        {
+          "feature": "AN7_subwin_rms_mean",
+          "importance": 0.013333333333333334
+        }
+      ]
+    },
+    "SVM_RBF": {
+      "window_metrics": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 120,
+          "fp": 0,
+          "fn": 0,
+          "tp": 120
+        }
+      },
+      "recording_metrics": {
+        "primary_mean_prob": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": {
+            "tn": 2,
+            "fp": 0,
+            "fn": 0,
+            "tp": 2
+          }
+        },
+        "secondary_majority_vote_accuracy": 1.0,
+        "per_recording": {
+          "D10": {
+            "true_label": 1,
+            "mean_prob": 0.996888,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "D9": {
+            "true_label": 1,
+            "mean_prob": 0.997554,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "H10": {
+            "true_label": 0,
+            "mean_prob": 0.00233,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          },
+          "H9": {
+            "true_label": 0,
+            "mean_prob": 0.002572,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          }
+        }
+      },
+      "top_20_features": []
+    },
+    "GradientBoosting": {
+      "window_metrics": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 120,
+          "fp": 0,
+          "fn": 0,
+          "tp": 120
+        }
+      },
+      "recording_metrics": {
+        "primary_mean_prob": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": {
+            "tn": 2,
+            "fp": 0,
+            "fn": 0,
+            "tp": 2
+          }
+        },
+        "secondary_majority_vote_accuracy": 1.0,
+        "per_recording": {
+          "D10": {
+            "true_label": 1,
+            "mean_prob": 0.999978,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "D9": {
+            "true_label": 1,
+            "mean_prob": 0.999978,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "H10": {
+            "true_label": 0,
+            "mean_prob": 2.2e-05,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          },
+          "H9": {
+            "true_label": 0,
+            "mean_prob": 2.2e-05,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          }
+        }
+      },
+      "top_20_features": [
+        {
+          "feature": "AN10_iqr",
+          "importance": 0.0964434838282117
+        },
+        {
+          "feature": "AN7_spectral_total_power",
+          "importance": 0.08705533539566317
+        },
+        {
+          "feature": "AN5_band_10_100hz",
+          "importance": 0.08553881648426082
+        },
+        {
+          "feature": "AN4_spectral_centroid_hz",
+          "importance": 0.0787769523708183
+        },
+        {
+          "feature": "AN3_spectral_entropy",
+          "importance": 0.07093779606670109
+        },
+        {
+          "feature": "AN8_min_ac",
+          "importance": 0.06424441266169771
+        },
+        {
+          "feature": "AN8_shape_factor",
+          "importance": 0.05788634977588746
+        },
+        {
+          "feature": "AN3_band_6000_12000hz",
+          "importance": 0.05234753330952917
+        },
+        {
+          "feature": "AN8_iqr",
+          "importance": 0.04274665119818876
+        },
+        {
+          "feature": "AN8_band_100_500hz",
+          "importance": 0.038593069104531225
+        },
+        {
+          "feature": "AN8_dominant_freq_hz",
+          "importance": 0.034880108486371256
+        },
+        {
+          "feature": "AN7_band_12000_20000hz",
+          "importance": 0.028483668005185717
+        },
+        {
+          "feature": "AN3_spectral_centroid_hz",
+          "importance": 0.02577236051517029
+        },
+        {
+          "feature": "AN5_subwin_rms_mean",
+          "importance": 0.023290224714528376
+        },
+        {
+          "feature": "AN3_min_ac",
+          "importance": 0.02168617276930196
+        },
+        {
+          "feature": "AN7_spectral_centroid_hz",
+          "importance": 0.019469555165810563
+        },
+        {
+          "feature": "AN9_band_6000_12000hz",
+          "importance": 0.017213329917670182
+        },
+        {
+          "feature": "AN7_subwin_rms_max",
+          "importance": 0.01556706331513317
+        },
+        {
+          "feature": "AN3_subwin_rms_max",
+          "importance": 0.014075720668250694
+        },
+        {
+          "feature": "ratio_AN8_to_AN3_rms",
+          "importance": 0.012765877453928506
+        }
+      ]
+    },
+    "HistGradientBoosting": {
+      "window_metrics": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 120,
+          "fp": 0,
+          "fn": 0,
+          "tp": 120
+        }
+      },
+      "recording_metrics": {
+        "primary_mean_prob": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": {
+            "tn": 2,
+            "fp": 0,
+            "fn": 0,
+            "tp": 2
+          }
+        },
+        "secondary_majority_vote_accuracy": 1.0,
+        "per_recording": {
+          "D10": {
+            "true_label": 1,
+            "mean_prob": 0.999978,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "D9": {
+            "true_label": 1,
+            "mean_prob": 0.999978,
+            "vote_frac_damaged": 1.0,
+            "pred_label_mean_prob": 1
+          },
+          "H10": {
+            "true_label": 0,
+            "mean_prob": 2.2e-05,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          },
+          "H9": {
+            "true_label": 0,
+            "mean_prob": 2.2e-05,
+            "vote_frac_damaged": 0.0,
+            "pred_label_mean_prob": 0
+          }
+        }
+      },
+      "top_20_features": []
+    }
+  }
+}

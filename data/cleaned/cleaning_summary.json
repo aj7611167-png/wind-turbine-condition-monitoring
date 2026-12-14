@@ -1,0 +1,224 @@
+{
+  "n_recordings": 20,
+  "n_healthy_recordings": 10,
+  "n_damaged_recordings": 10,
+  "sampling_rate_hz": 40000,
+  "duration_per_recording_sec": 60.0,
+  "total_samples_per_channel": 48000000,
+  "total_samples_all_8_channels": 384000000,
+  "included_channels": [
+    "AN3",
+    "AN4",
+    "AN5",
+    "AN6",
+    "AN7",
+    "AN8",
+    "AN9",
+    "AN10"
+  ],
+  "excluded_channels": [
+    "Speed",
+    "Torque"
+  ],
+  "total_missing_nans": 0,
+  "total_infinite_values": 0,
+  "total_flatline_channel_windows": 0,
+  "non_float64_corrected": 0,
+  "duplicate_recordings": [],
+  "duplicate_1s_windows": 0,
+  "outlier_policy": "Physical vibration impulses (>1.5x IQR / >3 sigma) were audited across all 48M samples and intentionally retained after confirming zero NaN/Inf/sensor corruption, because impulsive amplitude spikes carry key fault information.",
+  "dc_centering_method": "Anchored per-1s-window subtraction (x_shifted = x - x[0]; x_c = x_shifted - mean(x_shifted))",
+  "excluded_channel_audit": [
+    {
+      "recording_id": "H1",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.0921727986282281,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H2",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.092106429408642,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H3",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.09221323808017187,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H4",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.09196795478798449,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H5",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.09204853901871247,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H6",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.0921230004901144,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H7",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.09223592730102052,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H8",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.09209952333455827,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H9",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.0920098079602234,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "H10",
+      "label_name": "Healthy",
+      "speed_present": true,
+      "speed_mean": 0.09210161610784319,
+      "torque_present": false,
+      "torque_mean": null
+    },
+    {
+      "recording_id": "D1",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1799.8232150126978,
+      "torque_present": true,
+      "torque_mean": 150.35101204845722
+    },
+    {
+      "recording_id": "D2",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1799.7723880409003,
+      "torque_present": true,
+      "torque_mean": 150.66912889847282
+    },
+    {
+      "recording_id": "D3",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1799.8505294167153,
+      "torque_present": true,
+      "torque_mean": 150.88764592926094
+    },
+    {
+      "recording_id": "D4",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1799.6816856039595,
+      "torque_present": true,
+      "torque_mean": 151.10371818641428
+    },
+    {
+      "recording_id": "D5",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1799.938519954642,
+      "torque_present": true,
+      "torque_mean": 151.2200912193678
+    },
+    {
+      "recording_id": "D6",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1799.7236250477529,
+      "torque_present": true,
+      "torque_mean": 151.39419447872703
+    },
+    {
+      "recording_id": "D7",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1800.4891830638396,
+      "torque_present": true,
+      "torque_mean": 151.46975319862648
+    },
+    {
+      "recording_id": "D8",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1800.3712218907563,
+      "torque_present": true,
+      "torque_mean": 151.68607559520098
+    },
+    {
+      "recording_id": "D9",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1800.6593050929753,
+      "torque_present": true,
+      "torque_mean": 151.79325581263325
+    },
+    {
+      "recording_id": "D10",
+      "label_name": "Damaged",
+      "speed_present": true,
+      "speed_mean": 1800.976051111956,
+      "torque_present": true,
+      "torque_mean": 151.92248848859052
+    }
+  ],
+  "mean_dc_offset_by_class_channel": {
+    "Damaged_AN10": -0.01724,
+    "Damaged_AN3": -0.03058,
+    "Damaged_AN4": -0.0195,
+    "Damaged_AN5": -0.13194,
+    "Damaged_AN6": -0.04362,
+    "Damaged_AN7": -0.05888,
+    "Damaged_AN8": -0.04251,
+    "Damaged_AN9": -0.08375,
+    "Healthy_AN10": 0.00513,
+    "Healthy_AN3": -0.00366,
+    "Healthy_AN4": -0.00239,
+    "Healthy_AN5": -0.09253,
+    "Healthy_AN6": -0.23748,
+    "Healthy_AN7": 0.01885,
+    "Healthy_AN8": -0.08613,
+    "Healthy_AN9": -0.37921
+  },
+  "mean_iqr_outlier_pct_by_class": {
+    "Damaged": 0.638,
+    "Healthy": 0.5775
+  },
+  "mean_3sigma_pct_by_class": {
+    "Damaged": 0.2413,
+    "Healthy": 0.2272
+  },
+  "cleaned_artifacts": {
+    "outlier_audit_csv": "data/cleaned/outlier_audit.csv",
+    "cleaned_windows_1s_parquet": "data/cleaned/cleaned_windows_1s.parquet",
+    "cleaned_timeseries_100hz_parquet": "data/cleaned/cleaned_timeseries_100hz.parquet"
+  }
+}

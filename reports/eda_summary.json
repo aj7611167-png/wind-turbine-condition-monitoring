@@ -1,0 +1,81 @@
+{
+  "n_recordings": 20,
+  "n_windows_1s": 1200,
+  "channel_rms_ac_comparison": {
+    "AN3": {
+      "healthy_mean_rms": 1.132,
+      "damaged_mean_rms": 2.8553,
+      "ratio_damaged_to_healthy": 2.522
+    },
+    "AN4": {
+      "healthy_mean_rms": 1.9147,
+      "damaged_mean_rms": 2.8205,
+      "ratio_damaged_to_healthy": 1.473
+    },
+    "AN5": {
+      "healthy_mean_rms": 1.7186,
+      "damaged_mean_rms": 3.9499,
+      "ratio_damaged_to_healthy": 2.298
+    },
+    "AN6": {
+      "healthy_mean_rms": 2.8089,
+      "damaged_mean_rms": 4.3042,
+      "ratio_damaged_to_healthy": 1.532
+    },
+    "AN7": {
+      "healthy_mean_rms": 2.6189,
+      "damaged_mean_rms": 3.9424,
+      "ratio_damaged_to_healthy": 1.505
+    },
+    "AN8": {
+      "healthy_mean_rms": 4.747,
+      "damaged_mean_rms": 7.8841,
+      "ratio_damaged_to_healthy": 1.661
+    },
+    "AN9": {
+      "healthy_mean_rms": 2.0386,
+      "damaged_mean_rms": 7.2269,
+      "ratio_damaged_to_healthy": 3.545
+    },
+    "AN10": {
+      "healthy_mean_rms": 1.9117,
+      "damaged_mean_rms": 4.0366,
+      "ratio_damaged_to_healthy": 2.112
+    }
+  },
+  "top_positively_correlated_features_with_damaged": {
+    "AN9_rms": 0.9997,
+    "AN9_iqr": 0.9997,
+    "AN9_spectral_total_power": 0.9994,
+    "AN9_spectral_bandwidth_hz": 0.9994,
+    "AN9_band_2000_6000hz": 0.9993,
+    "AN3_rms": 0.9992,
+    "AN3_iqr": 0.9991,
+    "AN10_rms": 0.9989,
+    "AN5_rms": 0.9988,
+    "AN10_iqr": 0.9988
+  },
+  "top_negatively_correlated_features_with_damaged": {
+    "AN7_spectral_bandwidth_hz": -0.9996,
+    "AN7_band_12000_20000hz": -0.9966,
+    "AN6_dominant_freq_hz": -0.996,
+    "AN9_band_500_2000hz": -0.9931,
+    "AN7_spectral_centroid_hz": -0.9896,
+    "AN5_band_12000_20000hz": -0.9889,
+    "AN5_band_10_100hz": -0.9885,
+    "AN8_band_100_500hz": -0.9871,
+    "AN9_band_10_100hz": -0.9853,
+    "AN10_spectral_bandwidth_hz": -0.9747
+  },
+  "alarm_information_status": "No SCADA alarm log is present in 738.zip. Instead, NREL PDF Table 5 documents 7 physical post-disassembly damage modes on the single damaged gearbox.",
+  "figures_generated": [
+    "01_class_distribution.png",
+    "02_missing_and_channel_audit.png",
+    "03_sensor_rms_distributions.png",
+    "04_correlation_heatmaps.png",
+    "05_timeseries_trends.png",
+    "06_recording_wise_comparison.png",
+    "07_outlier_analysis.png",
+    "08_spectral_band_comparison.png"
+  ]
+}

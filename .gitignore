@@ -1,0 +1,20 @@
+# Original datasets
+738.zip
+drive-download-*.zip
+data/raw/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# Preserve Streamlit configuration files
+.streamlit/secrets.toml
